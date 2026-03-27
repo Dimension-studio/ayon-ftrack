@@ -11,7 +11,7 @@ ayon-python-api==1.0.0rc3
 pydantic==1.10.2
 pyparsing==2.4.7
 python-dateutil==2.8.2
-requests==2.28.1
+requests==2.33.0
 six==1.16.0
 termcolor==1.1.0
 typing-extensions==4.4.0
